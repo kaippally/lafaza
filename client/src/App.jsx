@@ -144,6 +144,9 @@ export default function App() {
         {tab === 'search' && <Search />}
         {tab === 'about' && <About />}
       </main>
+      <footer className="sitefoot">
+        <a href="https://nishad.net/privacy.html" target="_blank" rel="noopener">Privacy</a>
+      </footer>
     </>
   );
 }
